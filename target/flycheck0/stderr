@@ -1,4 +1,0 @@
-    Checking rust_calculator v0.1.0 (/Users/tufan/workspace/rust_calculator)
-    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.30s
-warning: the following packages contain code that will be rejected by a future version of Rust: nom v1.2.4
-note: to see what the problems were, use the option `--future-incompat-report`, or run `cargo report future-incompatibilities --id 1`
